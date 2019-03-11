@@ -29,3 +29,5 @@ https://arxiv.org/abs/1801.04013
 
 Predicting brain age with deep learning from raw imaging data results in a reliable and heritable biomarker
 https://arxiv.org/pdf/1612.02572.pdf
+
+E. C. Robinson, A. Hammers, A. Ericsson, A. D. Edwards, D. Rueckert. Identifying population differences in whole-brain structural networks: A machine learning approach. NeuroImage, 50(3): 910-919, 2010.
